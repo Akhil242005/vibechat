@@ -1,0 +1,8 @@
+{
+  "name": "vibechat-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for VibeChat",
+  "scripts": {
+    "start": "echo 'Open index.html in browser or use: python -m http.server 3000'"
+  }
+}
